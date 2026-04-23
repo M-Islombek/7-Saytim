@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Navigatsiya */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ffcc00; /* Sariq rang */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* Hero Bo'limi */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    line-height: 1.2;
+}
+
+.hero-content h1 span {
+    color: #ffcc00;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    color: #cccccc;
+    font-size: 18px;
+    max-width: 500px;
+}
+
+/* Tugma */
+.btn {
+    padding: 15px 35px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s transform;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #e6b800;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ISLOMBEK<span>.</span></div>
+            <ul>
+                <li><a href="asosiy.html">Asosiy</a></li>
+                <li><a href="hizmat.html">Xizmatlar</a></li>
+                <li><a href="Aloqa.html">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Raqamli Dunyoni <br><span>Biz Bilan</span> Yarating</h1>
+            <p>UI/UX dizayn va dasturlash sohasidagi zamonaviy yechimlar.</p>
+            <button class="btn">Loyiha Boshlash</button>
+        </div>
+    </section>
+</body>
+</html>
